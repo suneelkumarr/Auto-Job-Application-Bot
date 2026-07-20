@@ -1,4 +1,4 @@
-## Job Automation Assistant Plan
-- [x] Build the job discovery and control-center dashboard: clean modern Linear-style UI with light sidebar, blue accent, bordered white cards on gray-50 background, job feed, match scores, safety status, activity timeline, and automation settings focused on user approval.
-- [x] Build the resume tailoring workspace: profile/resume editor, job description analyzer, keyword gap view, tailored resume draft sections, cover letter/recruiter message drafts, and review states before use.
-- [x] Build the application pipeline: searchable job table, application approval queue, status tracking, recruiter outreach draft manager, analytics cards, filters, and safeguards so applications are reviewed before submission.
+## Applyr Completion Plan
+- [x] Build the Discover jobs page: keep the existing light Linear-style UI with blue accent and bordered cards, add searchable/filterable latest job discovery, saved/dismissed actions, source chips, and role detail review.
+- [x] Build the Profile & resume and Job sources pages: editable user profile/resume preferences, source configuration cards, keyword and location preferences, and realistic connected-source management.
+- [x] Build the Safety & rules and Settings pages: approval rules, pacing controls, recruiter etiquette safeguards, notifications, account preferences, and clear safe-assistant copy throughout.

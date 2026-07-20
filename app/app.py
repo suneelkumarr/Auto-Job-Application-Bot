@@ -5,6 +5,11 @@ from app.pages.pipeline import pipeline_page
 from app.pages.outreach import outreach_page
 from app.pages.analytics import analytics_page
 from app.pages.activity import activity_page
+from app.pages.discover import discover_page
+from app.pages.profile import profile_page
+from app.pages.sources import sources_page
+from app.pages.safety import safety_page
+from app.pages.settings import settings_page
 
 
 def index() -> rx.Component:
@@ -12,12 +17,7 @@ def index() -> rx.Component:
 
 
 def discover() -> rx.Component:
-    return placeholder_page(
-        "Discover jobs",
-        "Browse and filter roles the assistant has surfaced.",
-        "compass",
-        "discover",
-    )
+    return discover_page()
 
 
 def tailor() -> rx.Component:
@@ -41,39 +41,19 @@ def activity() -> rx.Component:
 
 
 def profile() -> rx.Component:
-    return placeholder_page(
-        "Profile & resume",
-        "Your base resume, experience, and preferences.",
-        "user",
-        "profile",
-    )
+    return profile_page()
 
 
 def sources() -> rx.Component:
-    return placeholder_page(
-        "Job sources",
-        "Connect the boards and company sites to watch.",
-        "plug",
-        "sources",
-    )
+    return sources_page()
 
 
 def safety() -> rx.Component:
-    return placeholder_page(
-        "Safety & rules",
-        "Approval rules, pacing, and recruiter etiquette.",
-        "shield-check",
-        "safety",
-    )
+    return safety_page()
 
 
 def settings() -> rx.Component:
-    return placeholder_page(
-        "Settings",
-        "Account, notifications, and preferences.",
-        "settings",
-        "settings",
-    )
+    return settings_page()
 
 
 app = rx.App(
